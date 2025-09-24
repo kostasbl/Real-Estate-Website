@@ -1,0 +1,74 @@
+html{
+    background-color: rgb(194, 214, 119);
+}
+#container{
+    background-color:rgb(23, 36, 43); 
+}
+#container div {
+    color: white;
+}
+#formContainer{
+    background-color: rgb(146, 172, 188);
+}
+#header div{
+    background-color: rgb(194, 214, 119);
+}
+#menu{
+    background-color: rgb(194, 214, 119);   
+}
+#menu a{
+    color: black;
+}
+#header div a:hover{
+    background-color:rgb(113, 159, 162); 
+}
+
+ul li ul.dropdownlist{
+    background-color:rgb(182, 228, 232);
+}
+ul li a:hover{
+    background-color:rgb(97, 172, 147); 
+}
+#header h1{
+    color: black
+}
+#header p{
+    color: black
+}
+#footer{
+    background-color:rgb(74, 88, 95); 
+}
+#AVmain th{
+    background-color: rgb(130, 183, 186);
+}
+#header a{
+    color: black;
+}
+#finduserdata{
+    background-color: rgb(146, 172, 188);
+}
+hr{
+    border: 20px solid  rgb(194, 214, 119);   
+}
+#subdiv{
+    background-color: rgb(52, 62, 54);
+}
+#addCon{
+    background-color: rgb(146, 172, 188);
+}
+#AddImgDiv{
+    background-color: rgb(146, 172, 188);
+}
+#EditCon{
+    background-color: rgb(146, 172, 188);
+}
+tr td p{
+    color: white
+}
+#userpagemain h2,h3{
+    color: white
+}
+
+#Dform2 h2{
+    color: white;
+}
